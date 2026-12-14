@@ -23,6 +23,7 @@ print("3. Number of students who passed:", num_passed, "\n")
 bonus_scores = scores + 5
 print("4. Scores with 5 bonus marks:", bonus_scores, "\n")
 
-# 5. Calculate the correlation between hours and scores
+# 5. Calculate the correlation between hours and scores and explain it
 correlation = np.corrcoef(hours, scores)[0, 1]
 print(f"5. Correlation between hours and scores: {correlation:.4f}")
+print("Explanation: The positive sign and near-1.0 magnitude (0.9927) indicate an extremely strong positive linear relationship, meaning that exam scores increase almost proportionally as the number of hours studied rises.")
